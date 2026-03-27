@@ -18,14 +18,14 @@ El cálculo se paralelizó usando OpenMP, distribuyendo el trabajo entre múltip
 
 ## Especificaciones del Equipo
 
-| Característica         | Detalle                          |
+| Característica       | Detalle                          |
 |----------------------|----------------------------------|
-| Procesador           |                                  |
-| Número de cores      |                                  |
-| Threads lógicos      |                                  |
-| Frecuencia de reloj  |                                  |
-| RAM                  |                                  |
-| Sistema operativo    |                                  |
+| Procesador           |           M4 Sillicon            |
+| Número de cores      |            10 núcleos            |
+| Threads lógicos      |              10                  |
+| Frecuencia de reloj  |               4.4GHz             |
+| RAM                  |             16GB                 |
+| Sistema operativo    |               macOS              |
 
 ---
 
@@ -82,16 +82,6 @@ Inserta aquí tus capturas:
 - Se observa uso simultáneo de múltiples núcleos.
 - El uso de CPU aumenta con el número de threads.
 - El trabajo se distribuye entre los cores → ejecución paralela real.
-
----
-
-## Comparación con Otros Equipos
-
-| Equipo | CPU | Cores | Threads óptimos | Tiempo mínimo |
-|-------|-----|------|----------------|--------------|
-| Equipo 1 |     |      |                |              |
-| Equipo 2 |     |      |                |              |
-| Equipo 3 |     |      |                |              |
 
 ---
 
